@@ -39,3 +39,4 @@ AreaControl 是针对 TeaCon2020 的实际需求制作的区域保护 Mod，长�
 |`area.allow_explosion`|`true`/`false`|允许/禁止爆炸。|
 |`area.allow_explosion_affect_blocks`|`true`/`false`|允许/禁止爆炸破坏方块。和上面那个禁止爆炸不一样的是，此时爆炸已经发生。|
 |`area.allow_explosion_affect_entities`|`true`/`false`|允许/禁止爆炸波及实体。和上面那个禁止爆炸不一样的是，此时爆炸已经发生。|
+|`area.display_name`|字符串|执行 `/ac current` 时显示的领地名称，未来也会在其他地方用作领地的显示名。|
