@@ -41,6 +41,7 @@ AreaControl 是针对 TeaCon2020 的实际需求制作的区域保护 Mod，长�
 |`area.allow_activate_block`|`true`/`false`|允许/禁止玩家通过右键点击方块交互。|
 |`area.allow_use_item`|`true`/`false`|允许/禁止玩家右击使用物品。|
 |`area.allow_place_block`|`true`/`false`|允许/禁止玩家放置方块。|
+|`area.allow_trample_farmland`|`true`/`false`|允许/禁止耕地被踩回普通泥土。|
 |`area.allow_explosion`|`true`/`false`|允许/禁止爆炸。|
 |`area.allow_explosion_affect_blocks`|`true`/`false`|允许/禁止爆炸破坏方块。和上面那个禁止爆炸不一样的是，此时爆炸已经发生。|
 |`area.allow_explosion_affect_entities`|`true`/`false`|允许/禁止爆炸波及实体。和上面那个禁止爆炸不一样的是，此时爆炸已经发生。|
