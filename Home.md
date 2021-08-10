@@ -33,7 +33,7 @@ AreaControl 是针对 TeaCon2020 的实际需求制作的区域保护 Mod，长�
 |`area.allow_spawn`|`true`/`false`|允许/禁止生物生成。|
 |`area.allow_special_spawn`|`true`/`false`|允许/禁止生物通过刷怪笼等“特殊方式”生成。|
 |`area.allow_pvp`|`true`/`false`|允许/禁止玩家攻击玩家（PvP）|
-|`area.allow_attack`|`true`/`false`|允许/禁止玩家攻击不是玩家的实体。|
+|`area.allow_attack`|`true`/`false`|允许/禁止玩家攻击不是玩家的实体（PvE）。|
 |`area.allow_interact_entity_specific`|`true`/`false`|允许/禁止玩家与实体的“某一部分”进行交互。|
 |`area.allow_interact_entity`|`true`/`fasle`|允许/禁止玩家与实体进行交互。和上面那个有微妙差异，具体差异暂时不明确。|
 |`area.allow_break_block`|`true`/`false`|允许/禁止玩家破坏方块。|
