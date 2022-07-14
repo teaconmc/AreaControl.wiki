@@ -56,7 +56,6 @@ AreaControl 是针对 TeaCon2020/2021/2022/…… 的实际需求制作的区域
 |`area.allow_explosion`|`true`/`false`|允许/禁止爆炸。|
 |`area.allow_explosion_affect_blocks`|`true`/`false`|允许/禁止爆炸破坏方块。和上面那个禁止爆炸不一样的是，此时爆炸已经发生，只是允许/禁止破坏方块。若受此保护的领地外发生爆炸波及到领地内，领地内的方块仍然受到保护。|
 |`area.allow_explosion_affect_entities`|`true`/`false`|允许/禁止爆炸波及实体。和上面那个禁止爆炸不一样的是，此时爆炸已经发生，只是允许/禁止对实体造成伤害。若受此保护的领地外发生爆炸波及到领地内，领地内的实体仍然受到保护。|
-|`area.display_name`|字符串|执行 `/ac current` 时显示的领地名称，未来也会在其他地方用作领地的显示名。|
 
 ### 未来可能有变化的功能：仅针对特定方块生效的属性
 
