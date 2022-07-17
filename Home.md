@@ -39,9 +39,10 @@ AreaControl 是针对 TeaCon2020/2021/2022/…… 的实际需求制作的区域
 
 ## 我周围是不是圈过地？
 
-执行命令 `/ac nearby` 即可得知。请注意，此功能需要客户端也安装 AreaControl 才有效果！
+执行命令 `/ac nearby` 即可得知。
+AreaControl 会以服务器视距为基准找出你附近的领地，并在聊天栏中给出数量、各自的范围以及点击就可以执行 `/tp` 命令的「按钮」。
 
-针对原版客户端的 `/ac nearby` 实现仍然在策划中，敬请期待。
+如果你客户端装有 AreaControl，你附近的领地会有一层<ruby>碧绿色<rp>（</rp><rt>Aquamarine</rt><rp>）</rp></ruby>高亮，而嵌套在领地中的领地则会以<ruby>青蓝色<rp>（</rp><rt>Azure</rt><rp>）</rp></ruby>高亮。
 
 ## 领地保护控制
 
