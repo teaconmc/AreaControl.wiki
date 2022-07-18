@@ -34,7 +34,6 @@ AreaControl 是针对 TeaCon2020/2021/2022/…… 的实际需求制作的区域
 如果你还没申领领地，只是标错了位置：你可以直接去敲正确的位置，AreaControl 只会记录你敲的最后两个位置；你也可以执行 `/ac claim cancel` 取消你选中的范围。
 `/ac claim cancel` 还有两个同义词：`/ac desel` 和 `/ac deselect`，三个命令效果一致。
 
-
 如果你已经申领领地，然后才发现圈错了：站在圈错的领地里执行命令 `/ac unclaim` 放弃该领地。请注意，如果你在互相嵌套的领地里，放弃领地的顺序是从内到外的。
 
 ## 我周围是不是圈过地？
@@ -43,6 +42,10 @@ AreaControl 是针对 TeaCon2020/2021/2022/…… 的实际需求制作的区域
 AreaControl 会以服务器视距为基准找出你附近的领地，并在聊天栏中给出数量、各自的范围以及点击就可以执行 `/tp` 命令的「按钮」。
 
 如果你客户端装有 AreaControl，你附近的领地会有一层<ruby>碧绿色<rp>（</rp><rt>Aquamarine</rt><rp>）</rp></ruby>高亮，而嵌套在领地中的领地则会以<ruby>青蓝色<rp>（</rp><rt>Azure</rt><rp>）</rp></ruby>高亮。
+
+## 我都圈过哪？
+
+执行命令 `/ac mine` 即可得知你名下的领地。
 
 ## 领地保护控制
 
@@ -57,7 +60,7 @@ AreaControl 会以服务器视距为基准找出你附近的领地，并在聊�
 |:----|:----|:----|
 |`area.allow_spawn`|`true`/`false`|允许/禁止生物生成。|
 |`area.allow_special_spawn`|`true`/`false`|允许/禁止生物通过刷怪笼等“特殊方式”生成。|
-|`area.allow_pvp`|`true`/`false`|允许/禁止玩家攻击玩家（PvP）|
+|`area.allow_pvp`|`true`/`false`|允许/禁止玩家攻击玩家（PvP）。请注意，这个属性不能阻止虚空伤害等无视 `invulnerable` 标签的伤害，以确保在服务器实体数量异常时 `/kill` 等命令仍可以正常工作。|
 |`area.allow_attack`|`true`/`false`|允许/禁止玩家攻击不是玩家的实体（PvE）。请注意，这个属性不能阻止虚空伤害等无视 `invulnerable` 标签的伤害，以确保在服务器实体数量异常时 `/kill` 等命令仍可以正常工作。|
 |`area.allow_interact_entity_specific`|`true`/`false`|允许/禁止玩家与实体的“某一部分”进行交互。|
 |`area.allow_interact_entity`|`true`/`fasle`|允许/禁止玩家与实体进行交互。和上面那个有微妙差异，具体差异暂时不明确。|
@@ -70,6 +73,7 @@ AreaControl 会以服务器视距为基准找出你附近的领地，并在聊�
 |`area.allow_explosion`|`true`/`false`|允许/禁止爆炸。|
 |`area.allow_explosion_affect_blocks`|`true`/`false`|允许/禁止爆炸破坏方块。和上面那个禁止爆炸不一样的是，此时爆炸已经发生，只是允许/禁止破坏方块。若受此保护的领地外发生爆炸波及到领地内，领地内的方块仍然受到保护。|
 |`area.allow_explosion_affect_entities`|`true`/`false`|允许/禁止爆炸波及实体。和上面那个禁止爆炸不一样的是，此时爆炸已经发生，只是允许/禁止对实体造成伤害。若受此保护的领地外发生爆炸波及到领地内，领地内的实体仍然受到保护。|
+|`area.allow_fire_spread`|`true`/`false`|允许/禁止原版火方块的随机刻。禁止此属性的效果有：原版火方块不能蔓延、雨不能浇灭原版火方块、原版火方块不能让附近易燃方块着火等。|
 
 ### 未来可能有变化的功能：仅针对特定方块生效的属性
 
