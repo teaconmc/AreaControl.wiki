@@ -79,7 +79,7 @@ AreaControl 会以服务器视距为基准找出你附近的领地，并在聊�
 
 |属性名|值|效果|
 |:----|:----|:----|
-|`area.allow_spawn`|`true`/`false`|允许/禁止任何实体生成。注意，此属性也会影响物品掉落等机制，如若需要允许物品掉落，请将领地内的 `area.allow_spawn.minecraft:item` 设置为 `true`。|
+|`area.allow_spawn`|`true`/`false`|允许/禁止任何实体生成。注意，此属性也会影响物品掉落等机制，如若需要允许物品掉落，请将领地内的 `area.allow_spawn.minecraft:item` 设置为 `true`。类似的，如果你需要允许下落方块，请将 `area.allow_spawn.minecraft:falling_block` 设置为 `true`。|
 |`area.allow_special_spawn`|`true`/`false`|~~允许/禁止生物通过刷怪笼等“特殊方式”生成~~ 已弃用，目前设置无效果。|
 |`area.allow_pvp`|`true`/`false`|允许/禁止玩家攻击玩家（PvP）。请注意，这个属性不能阻止虚空伤害等无视 `invulnerable` 标签的伤害，以确保在服务器实体数量异常时 `/kill` 等命令仍可以正常工作。|
 |`area.allow_attack`|`true`/`false`|允许/禁止玩家攻击不是玩家的实体（PvE）。请注意，这个属性不能阻止虚空伤害等无视 `invulnerable` 标签的伤害，以确保在服务器实体数量异常时 `/kill` 等命令仍可以正常工作。|
