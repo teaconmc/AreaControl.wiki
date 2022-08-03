@@ -79,8 +79,8 @@ AreaControl 会以服务器视距为基准找出你附近的领地，并在聊�
 
 |属性名|值|效果|
 |:----|:----|:----|
-|`area.allow_spawn`|`true`/`false`|允许/禁止生物生成。|
-|`area.allow_special_spawn`|`true`/`false`|允许/禁止生物通过刷怪笼等“特殊方式”生成。|
+|`area.allow_spawn`|`true`/`false`|允许/禁止任何实体生成。注意，此属性也会影响物品掉落等机制，如若需要允许物品掉落，请将领地内的 `area.allow_spawn.minecraft:item` 设置为 `true`。|
+|`area.allow_special_spawn`|`true`/`false`|~~允许/禁止生物通过刷怪笼等“特殊方式”生成~~ 已弃用。|
 |`area.allow_pvp`|`true`/`false`|允许/禁止玩家攻击玩家（PvP）。请注意，这个属性不能阻止虚空伤害等无视 `invulnerable` 标签的伤害，以确保在服务器实体数量异常时 `/kill` 等命令仍可以正常工作。|
 |`area.allow_attack`|`true`/`false`|允许/禁止玩家攻击不是玩家的实体（PvE）。请注意，这个属性不能阻止虚空伤害等无视 `invulnerable` 标签的伤害，以确保在服务器实体数量异常时 `/kill` 等命令仍可以正常工作。|
 |`area.allow_interact_entity_specific`|`true`/`false`|允许/禁止玩家与实体的“某一部分”进行交互。|
@@ -101,6 +101,15 @@ AreaControl 会以服务器视距为基准找出你附近的领地，并在聊�
 特别的，`area.allow_break_block`、`area.allow_click_block` 还允许指定特定的方块，例如 `area.allow_break_block.minecraft:dirt` 设定为 `false` 时只会禁止破坏泥土。若同时存在 `area.allow_break_block.minecraft:dirt` 和 `area.allow_break_block`，前者优先级更高。其他属性可以类推。
 
 因为 Minecraft 的命令系统限制，你需要输入 `/ac current properties set 'area.allow_break_block.minecraft:dirt' false`——请注意那一对单引号。
+
+支持此语法的属性：
+
+  - `area.allow_break_block`（后接 `.[方块注册名]`）
+  - `area.allow_click_block`（后接 `.[方块注册名]`）
+  - `arae.allow_place_block`（后接 `.[方块注册名]`）
+  - `area.allow_activate_block`（后接 `.[方块注册名]`）
+  - `area.allow_spawn`（后接 `.[实体类型注册名]`）
+  - `area.allow_use_item`（后接 `.[物品注册名]`）
 
 暂时还不支持自动补全这种后接方块注册名的属性——不远的将来会有的。
 
