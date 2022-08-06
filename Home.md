@@ -88,7 +88,7 @@ AreaControl 会以服务器视距为基准找出你附近的领地，并在聊�
 |`area.allow_break_block`|`true`/`false`|允许/禁止玩家破坏方块。|
 |`area.allow_click_block`|`true`/`false`|允许/禁止玩家通过左键点击方块交互。|
 |`area.allow_activate_block`|`true`/`false`|允许/禁止玩家通过右键点击方块交互。|
-|`area.allow_possess.[物品注册名]`|`true`/`false`|允许/禁止玩家持有特定物品。「持有」的定义是「在玩家背包中出现」。暂时不能兼容例如 Curios 等添加额外物品栏的模组。特别的，不接任何物品注册名的 `area.allow_possess_item` 目前没有任何效果。|
+|`area.allow_possess.[物品注册名]`|`true`/`false`|允许/禁止玩家持有特定物品。「持有」的定义是「在玩家背包中出现」。暂时不能兼容例如 Curios 等添加额外物品栏的模组。特别的，不接任何物品注册名的 `area.allow_possess` 目前没有任何效果。|
 |`area.allow_use_item`|`true`/`false`|允许/禁止玩家右击使用物品。|
 |`area.allow_place_block`|`true`/`false`|允许/禁止玩家放置方块。需要注意的是，1. 打火石在地上点火受此属性影响 2. 客户端可能会看到物品数量减 1，但实际上并没有。|
 |`area.allow_trample_farmland`|`true`/`false`|允许/禁止耕地被踩回普通泥土。|
