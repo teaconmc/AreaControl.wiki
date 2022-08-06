@@ -103,6 +103,8 @@ AreaControl 会以服务器视距为基准找出你附近的领地，并在聊�
 
 因为 Minecraft 的命令系统限制，你需要输入 `/ac current properties set 'area.allow_break_block.minecraft:dirt' false`——请注意那一对单引号。
 
+你还可以指定一整个模组的物品/方块，例如把 `area.allow_break_block.minecraft` 设定为 `false` 后将禁止破坏任何原版 Minecraft 的方块，其中 `minecraft` 是「原版 Minecraft」这个模组的的 ID。
+
 支持此语法的属性：
 
   - `area.allow_break_block`（后接 `.[方块注册名]`）
@@ -115,6 +117,21 @@ AreaControl 会以服务器视距为基准找出你附近的领地，并在聊�
   - `area.allow_possess`（后接 `.[物品注册名]`）
 
 暂时还不支持自动补全这种后接方块注册名的属性——不远的将来会有的。
+
+### 黑名单模式
+
+后接模组 ID 或物品/方块/实体 ID 的领地属性比什么都不接的属性优先级要高，你可以利用这一点实现黑名单模式。例如，如果你只想禁止生成原版 TNT：
+
+  1. 将 `area.allow_spawn` 设定为 `true`
+  2. 将 `area.allow_spawn.minecraft:tnt` 设定为 `false`
+
+即可。此时若有人在这个领地中激活一个 TNT，AreaControl 会只检查 `area.allow_spawn.minecraft:tnt` 并将其拦截，但对其他实体则会检查 `area.allow_spawn` 并放行。
+
+对于允许指定特定物品/方块/实体的属性，优先级顺序排列如下：
+
+  1. 精确到具体物品/方块/实体的优先级最高
+  2. 精确到模组 ID 的优先级中等
+  3. 不精确到任何特定物品/方块/实体的优先级最低
 
 ## 领地成员
 
