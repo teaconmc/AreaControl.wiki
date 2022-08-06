@@ -109,6 +109,7 @@ AreaControl 会以服务器视距为基准找出你附近的领地，并在聊�
   - `arae.allow_place_block`（后接 `.[方块注册名]`）
   - `area.allow_activate_block`（后接 `.[方块注册名]`）
   - `area.allow_spawn`（后接 `.[实体类型注册名]`）
+  - `area.allow_attack`（后接 `.[实体类型注册名]`）
   - `area.allow_use_item`（后接 `.[物品注册名]`）
 
 暂时还不支持自动补全这种后接方块注册名的属性——不远的将来会有的。
