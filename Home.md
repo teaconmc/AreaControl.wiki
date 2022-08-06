@@ -99,7 +99,7 @@ AreaControl 会以服务器视距为基准找出你附近的领地，并在聊�
 
 ### 未来可能有变化的功能：仅针对特定方块生效的属性
 
-特别的，`area.allow_break_block`、`area.allow_click_block` 还允许指定特定的方块，例如 `area.allow_break_block.minecraft:dirt` 设定为 `false` 时只会禁止破坏泥土。若同时存在 `area.allow_break_block.minecraft:dirt` 和 `area.allow_break_block`，前者优先级更高。其他属性可以类推。
+特别的，`area.allow_break_block`、`area.allow_click_block` 还允许指定特定的方块，例如 `area.allow_break_block.minecraft:dirt` 设定为 `false` 时只会禁止破坏泥土。
 
 因为 Minecraft 的命令系统限制，你需要输入 `/ac current properties set 'area.allow_break_block.minecraft:dirt' false`——请注意那一对单引号。
 
@@ -118,7 +118,7 @@ AreaControl 会以服务器视距为基准找出你附近的领地，并在聊�
 
 暂时还不支持自动补全这种后接方块注册名的属性——不远的将来会有的。
 
-### 黑名单模式
+### 黑名单模式，属性优先级
 
 后接模组 ID 或物品/方块/实体 ID 的领地属性比什么都不接的属性优先级要高，你可以利用这一点实现黑名单模式。例如，如果你只想禁止生成原版 TNT：
 
