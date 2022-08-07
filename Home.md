@@ -101,7 +101,7 @@ AreaControl 会以服务器视距为基准找出你附近的领地，并在聊�
 
 特别的，`area.allow_break_block`、`area.allow_click_block` 还允许指定特定的方块，例如 `area.allow_break_block.minecraft:dirt` 设定为 `false` 时只会禁止破坏泥土。
 
-你只需要输入 `/ac current properties set area.allow_break_block.minecraft:dirt false` 即可做到这一点。你会在输入的时候看到合适的自动补全，所以你不需要完整打出来。
+你只需要输入 `/ac current properties set area.allow_break_block.minecraft:dirt false` 即可做到这一点。你会在输入的时候看到合适的自动补全，所以你不需要完整背下来，只要打几个字母然后剩下的交给自动补全就行了。
 
 你还可以指定一整个模组的物品/方块，例如把 `area.allow_break_block.minecraft` 设定为 `false` 后将禁止破坏任何原版 Minecraft 的方块，其中 `minecraft` 是「原版 Minecraft」这个模组的的 ID。
 
