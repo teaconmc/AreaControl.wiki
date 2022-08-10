@@ -73,7 +73,15 @@ AreaControl 会以服务器视距为基准找出你附近的领地，并在聊�
 领地保护控制可由 `/ac current properties set [属性名] [属性值]` 修改。执行该指令时需要站在目标领地中。  
 你可以通过 `/ac current`（上面提到过了）得知你是不是站在目标领地中。
 
+你可以通过 `/ac current properties` 查看当前领地所有属性的值，或者通过 `/ac current properties set [属性名]` 查看特定属性的值。
+
 你还可以通过 `/ac current properties unset [属性名] [属性值]` 彻底清空特定的属性。
+
+### 递归查询
+
+领地的属性是层叠的：假如领地 A 禁止使用 TNT，但领地 A 的子领地 B 和 C 没有规定，则在 B 和 C 中会采用 A 的值（即禁止）。
+
+### 属性列表
 
 目前可用的属性如下表：
 
