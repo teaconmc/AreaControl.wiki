@@ -108,6 +108,7 @@ AreaControl 会以服务器视距为基准找出你附近的领地，并在聊�
 |`area.allow_explosion_affect_blocks`|`true`/`false`|允许/禁止爆炸破坏方块。和上面那个禁止爆炸不一样的是，此时爆炸已经发生，只是允许/禁止破坏方块。若受此保护的领地外发生爆炸波及到领地内，领地内的方块仍然受到保护。|
 |`area.allow_explosion_affect_entities`|`true`/`false`|允许/禁止爆炸波及实体。和上面那个禁止爆炸不一样的是，此时爆炸已经发生，只是允许/禁止对实体造成伤害。若受此保护的领地外发生爆炸波及到领地内，领地内的实体仍然受到保护。|
 |`area.allow_fire_spread`|`true`/`false`|允许/禁止原版火方块的随机刻。禁止此属性的效果有：原版火方块不能蔓延、雨不能浇灭原版火方块、原版火方块不能让附近易燃方块着火、熔岩无法引燃受此保护范围内的方块等。|
+|`area.allow_ride`|`true`/`false`|允许/禁止骑乘载具。若已经在载具上，会强制离开载具。|
 
 ### 未来可能有变化的功能：仅针对特定方块生效的属性
 
@@ -125,6 +126,7 @@ AreaControl 会以服务器视距为基准找出你附近的领地，并在聊�
   - `area.allow_activate_block`（后接 `.[方块注册名]`）
   - `area.allow_spawn`（后接 `.[实体类型注册名]`）
   - `area.allow_attack`（后接 `.[实体类型注册名]`）
+  - `area.allow_ride`（后接 `.[实体类型注册名]`）
   - `area.allow_use_item`（后接 `.[物品注册名]`）
   - `area.allow_possess`（后接 `.[物品注册名]`）
 
