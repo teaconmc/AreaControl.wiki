@@ -1,3 +1,7 @@
+Unless otherwise noted, these permission nodes only accept `true`/`false` values.
+
+Full Permission String is not used in a Forge-only environment; they may be useful if you happen to use a Forge-Bukkit hybrid.
+
 |    Mod ID    |             Node Name              |              Full Permission String             | Default Level |
 |--------------|------------------------------------|-------------------------------------------------|---------------|
 |`area_control`|`command.set_property`              |`area_control.command.set_property`              |   Op Only     |
