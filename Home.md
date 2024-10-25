@@ -1,3 +1,7 @@
+> 本文档年久失修，其中内容很可能已经过时。请谨慎阅读。
+
+------
+
 # AreaControl Manual
 
 AreaControl 是针对 TeaCon2020/2021/2022/…… 的实际需求制作的区域保护 Mod，长期目标是一套功能灵活的 Forge/Fabric 下的服务器领地解决方案。
